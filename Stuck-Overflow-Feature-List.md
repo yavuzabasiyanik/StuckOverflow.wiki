@@ -1,26 +1,34 @@
-## # 1. New account creation, log in, log out, and guest/demo login
+## # 1. New account creation, login, log out, and guest/demo login
 
 * Users can sign up, log in, and log out.
-* Users can use a demo log in to try the site. (optional)
+* Users can use a demo login to try the site. (optional)
 * Users can't use certain features without logging in (like posting questions and post-vote).
 * Logged in users are directed to their question page which displays questions.
 * Logged out users are directed to a home page.
 
-## 2. Questions
+## 2. Hosting on Heroku
+
+## 3. Questions
 
 * Logged in users can post questions.
 * Logged in users can edit and delete their own questions.
 * All users can view a sampling of the most recent questions.
 
-## 3. Answers
+## 4. Answers
 
 * Logged in users can post answers.
 * Logged in users can edit and delete their own answers.
 * All users can see all answers underneath questions.
 
-## 4. Votes
+## 5. Votes
 
-* Logged in users can vote unvote and delete a vote.
+* Logged n users can upvote an answer.
+* Logged n users can downvote an answer.
+* Logged in users can delete their vote for answers.
+
+## 6. Search
+
+* Logged users can search for questions.
 
 
 
