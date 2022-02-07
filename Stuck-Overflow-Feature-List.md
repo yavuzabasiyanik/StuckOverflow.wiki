@@ -9,13 +9,13 @@
 ## 2. Questions
 
 * Logged in users can post questions.
-* Logged in users can delete their own questions.
+* Logged in users can edit and delete their own questions.
 * All users can view a sampling of the most recent questions.
 
 ## 3. Answers
 
 * Logged in users can post answers.
-* Logged in users can delete their own answers.
+* Logged in users can edit and delete their own answers.
 * All users can see all answers underneath questions.
 
 ## 4. Votes
