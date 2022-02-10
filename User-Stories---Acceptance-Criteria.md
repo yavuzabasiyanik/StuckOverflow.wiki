@@ -23,6 +23,16 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying recent questions.
     * So that I can easily log out to keep my information secure.
-  
+
+## Questions
+* As an authorized or unauthorized user, I can browse questions and answers.
+* As a authorized user ( logged in ) I can create a new question.
+  * I have access to a form to create a new question.
+  * I can post up to 3 pictures for each individual question.
+  * Upon form submission, I'm redirected to the question page, where the newest question created is listed first.
+  * I can browse and view any questions.
+    * For questions I created, I can update and delete.
+
+
 
     
