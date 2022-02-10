@@ -25,7 +25,7 @@
     * So that I can easily log out to keep my information secure.
 
 ## Questions
-* As an authorized or unauthorized user, I can browse questions and answers.
+* As an authorized or unauthorized user, I can browse questions.
 * As a authorized user ( logged in ) I can create a new question.
   * I have access to a form to create a new question.
   * I can post up to 3 pictures for each individual question.
@@ -33,6 +33,15 @@
   * I can browse and view any questions.
     * For questions I created, I can update and delete.
 
+## Answers
+* As an authorized or unauthorized user, I can browse answers.
+* As an authorized user ( logged in ) I can create answers for questions.
+  * I have access to a form to create a new answer.
+  * I can post up to 3 pictures for each individual answer.
+  * Upon form submission, I'm redirected to the individual question page, where the highest voted answer is listed first, followed by date ( oldest to newest)
+  * I can browse and view any answers.
+    * For answers I created, I can update and delete.
+  
 
 
     
