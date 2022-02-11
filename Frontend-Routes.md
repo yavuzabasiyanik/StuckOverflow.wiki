@@ -19,12 +19,14 @@ This page displays a signup form with a navigation bar
 This page displays a list of all the questions with a navigation bar
   - GET /questions
   - POST /questions
-
+  - logged in: 
+    - GET /profile/:id
 
 ## **/questions/:id**
 ### Individual question
 This page displays an individual question with all of its answers/votes with a delete and update button if it belongs to the currently logged in user.  It has a navigation bar at the top that displays a log in/signup buttons or a logout button for the logged in user.  Logged in users and vote for answers on this page.
-
+ 
+  - GET /profile/:id
   - GET /questions/:id
   - POST /questions/:id
   - POST /questions/:id/answer
@@ -35,10 +37,11 @@ This page displays an individual question with all of its answers/votes with a d
     - POST /answers/:id/upvote
     - POST /answers/:id/downvote
 
-## **/profile**
+## **/profile/:id**
 ### Profile page that displays all of the user's questions and answers
-This page displays all of the user's questions and answers in lists in two tables.  Clicking on a answer or questions will redirect the user to that question page.
-  - GET /questions/:id
+This page displays all of the user's questions and answers in lists in two tables.  Clicking on a answer or question will redirect the user to that question page.
+
+- GET /questions/:id
 
 
 
