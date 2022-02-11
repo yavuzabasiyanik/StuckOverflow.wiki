@@ -18,7 +18,7 @@ This page displays a signup form with a navigation bar
 ### Questions page
 This page displays a list of all the questions with a navigation bar
   - GET /questions
-  - POST /questions
+  - POST /questions/ask
   - logged in: 
     - GET /profile/:id
 
