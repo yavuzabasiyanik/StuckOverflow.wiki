@@ -31,8 +31,9 @@ This page displays an individual question with all of its answers/votes with a d
   - POST /answers/:id
   - DELETE /answers/:id
   - DELETE /questions/:id
-  - POST /answers/:id/upvote
-  - POST /answers/:id/downvote
+  - API Routes:
+    - POST /answers/:id/upvote
+    - POST /answers/:id/downvote
 
 ## **/profile**
 
