@@ -42,6 +42,12 @@
   * I can browse and view any answers.
     * For answers I created, I can update and delete.
   
+## Votes
+* As an authorized and unauthorized user, I can see vote count for each answer.
+* As an authorized user ( logged in ) I can upvote/downvote on answers that are not my own.
+* As an authorized user I can remove/change my vote.
 
-
+## Search
+* As an unauthorized or authorized user, I can search for questions and answers by keyword.
+* If no keywords match, the search returns "No results found."
     
