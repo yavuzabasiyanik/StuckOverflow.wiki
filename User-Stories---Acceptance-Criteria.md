@@ -25,20 +25,22 @@
     * So that I can easily log out to keep my information secure.
 
 ## Questions
-### View Questions
--[ ] As an authorized or unauthorized user, I can browse questions.
-### As a authorized user ( logged in ) I can create a new question.
+### Create Questions
+- As a authorized user ( logged in ) I can create a new question.
   * I have access to a form to create a new question.
   * I can post up to 3 pictures for each individual question.
   * Upon form submission, I'm redirected to the question page, where the newest question created is listed first.
-### I can browse and view any questions as a user.
+### Viewing Questions
+- I can browse and view any questions as a user.
   * I can click on any questions on the question page
-### I can update any questions I have created once I have logged in
+### Updating Questions
+- I can update any questions I have created once I have logged in
   * There should be a button for any questions I have created that I can click to edit that question
   * I should be redirected to a form with all of the previous information is already prefilled out 
   * I should then be able to edit my question and hit a button to save my changes
   * If I do not want to edit anything I can hit a button to cancel
-### I can delete any questions that I have created once I have logged in
+### Delete Questions
+- I can delete any questions that I have created once I have logged in
   * For any questions that I have created there should be a delete button 
   * Once I click delete there should be a confirmation that pops up: 'Are you sure you want to delete this question?'
     - clicking the yes button will delete the post
@@ -46,31 +48,39 @@
 
 ## Answers
 
-### As an authorized user ( logged in ) I can create answers for questions.
+### Create Answers
+- As an authorized user ( logged in ) I can create answers for questions.
   * I have access to a form to create a new answer.
   * I can post up to 3 pictures for each individual answer.
   * Upon form submission, I'm redirected to the individual question page, where the highest voted answer is listed first, followed by date ( oldest to newest)
-### As a user, I can browse answers.
+### View Answers
+- As a user, I can browse answers.
   * I can browse and view any answers.
-### As an authorized user ( logged in ) I can update any answers that I have created
+### Update Answers
+- As an authorized user ( logged in ) I can update any answers that I have created
   * There should be a button for any answers I have created that I can click to edit that question
   * I should be redirected to a form with all of the previous information is already prefilled out 
   * I should then be able to edit my answer and hit a button to save my changes
   * If I do not want to edit anything I can hit a button to cancel    
-### As an authorized user ( logged in ) I can delete any answers that I have created
+### Delete Answers
+- As an authorized user ( logged in ) I can delete any answers that I have created
  * For any answers that I have created there should be a delete button 
  * Once I click delete there should be a confirmation that pops up: 'Are you sure you want to delete this question?'
     - clicking the yes button will delete the post
     - clicking the no button will cancel the operation
   
 ## Votes
-### As an authorized user ( logged in ) I can create an upvote or downvote on answers that are not my own.
+### Create Vote
+- As an authorized user ( logged in ) I can create an upvote or downvote on answers that are not my own.
   * By clicking an up arrow button I can create an upvote for the answer
   * By clicking an down arrow button I can create a downvote for the answer
-### As a user I can see vote count for each answer.
-### As an authorized user I can update my vote.
+### View Votes
+- As a user I can see vote count for each answer.
+### Update Vote
+- As an authorized user I can update my vote.
   * If I have already voted for a question I can change my vote by clicking the opposing button which will destroy my other vote and update my vote to the opposing vote
-### As an authorized user I can remove or delete my vote from an answer
+### Delete Vote
+- As an authorized user I can remove or delete my vote from an answer
   * By clicking the opposing button I can delete my vote. 
 
 ## Search
