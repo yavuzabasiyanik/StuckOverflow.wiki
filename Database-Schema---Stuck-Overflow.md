@@ -36,7 +36,6 @@
  | column name | data type | details | 
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
- | upVote | integer | | 
  | userId | integer | not null, references `Users` | 
  | answerId | integer | not null, references `Answers` | 
 
@@ -44,7 +43,6 @@
  | column name | data type | details | 
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key, increment | 
- | downVote | integer | | 
  | userId | integer | not null, references `Users` | 
  | answerId | integer | not null, references `Answers` | 
 
