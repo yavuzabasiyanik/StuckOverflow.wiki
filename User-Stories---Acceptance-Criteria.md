@@ -25,7 +25,8 @@
     * So that I can easily log out to keep my information secure.
 
 ## Questions
-### As an authorized or unauthorized user, I can browse questions.
+### View Questions
+-[ ] As an authorized or unauthorized user, I can browse questions.
 ### As a authorized user ( logged in ) I can create a new question.
   * I have access to a form to create a new question.
   * I can post up to 3 pictures for each individual question.
