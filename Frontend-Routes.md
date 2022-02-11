@@ -36,6 +36,10 @@ This page displays an individual question with all of its answers/votes with a d
     - POST /answers/:id/downvote
 
 ## **/profile**
+### Profile page that displays all of the user's questions and answers
+This page displays all of the user's questions and answers in lists in two tables.  Clicking on a answer or questions will redirect the user to that question page.
+  - GET /questions/:id
+
 
 
 
