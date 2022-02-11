@@ -2,28 +2,29 @@
 
 ## **/**
 ### Log in page
-This page displays a log in form with a link to sign up, and a navigation bar to navigate to questions.
+This page displays a log in form with a link to sign up, and a navigation bar
   - GET /
   - POST /
-  - GET /questions
+
 
 ## **/signup**
 ### Sign up page
-This page displays a signup form
+This page displays a signup form with a navigation bar
   - GET /signup
   - POST /signup
 
+
 ## **/questions**
 ### Questions page
-This page displays a list of all the questions
+This page displays a list of all the questions with a navigation bar
   - GET /questions
   - POST /questions
+
 
 ## **/questions/:id**
 ### Individual question
 This page displays an individual question with all of its answers/votes with a delete and update button if it belongs to the currently logged in user.  It has a navigation bar at the top that displays a log in/signup buttons or a logout button for the logged in user.  Logged in users and vote for answers on this page.
-  - GET /
-  - GET /signup
+
   - GET /questions/:id
   - POST /questions/:id
   - POST /questions/:id/answer
@@ -32,6 +33,9 @@ This page displays an individual question with all of its answers/votes with a d
   - DELETE /questions/:id
   - POST /answers/:id/upvote
   - POST /answers/:id/downvote
+
+## **/profile**
+
 
 
 
