@@ -5,14 +5,14 @@
 This page displays a log in form with a link to sign up, and a navigation bar
   - GET /
   - POST /
-
+#
 
 ## **/signup**
 ### Sign up page
 This page displays a signup form with a navigation bar
   - GET /signup
   - POST /signup
-
+#
 
 ## **/questions**
 ### Questions page
@@ -21,6 +21,7 @@ This page displays a list of all the questions with a navigation bar
   - POST /questions/ask
   - logged in: 
     - GET /profile/:id
+#
 
 ## **/questions/:id**
 ### Individual question
@@ -36,10 +37,12 @@ This page displays an individual question with all of its answers/votes with a d
   - API Routes:
     - POST /answers/:id/upvote
     - POST /answers/:id/downvote
+#
 
 ## **/profile/:id**
 ### Profile page that displays all of the user's questions and answers
 This page displays all of the user's questions and answers in lists in two tables.  Clicking on a answer or question will redirect the user to that question page.
+#
 
 - GET /questions/:id
 
