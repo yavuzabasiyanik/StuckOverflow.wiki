@@ -1,4 +1,4 @@
-## # 1. New account creation, login, log out, and guest/demo login
+## 1. New account creation, login, log out, and guest/demo login
 
 * Users can sign up, log in, and log out.
 * Users can use a demo login to try the site. (optional)
