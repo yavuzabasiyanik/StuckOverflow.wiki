@@ -28,7 +28,7 @@
 
 ## 6. Search
 
-* Logged users can search for questions and answers.
+* Logged in users can search for questions and answers.
 
 
 
