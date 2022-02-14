@@ -22,8 +22,8 @@
 
 ## 5. Votes
 
-* Logged n users can upvote an answer.
-* Logged n users can downvote an answer.
+* Logged in users can upvote an answer.
+* Logged in users can downvote an answer.
 * Logged in users can delete their vote for answers.
 
 ## 6. Search
